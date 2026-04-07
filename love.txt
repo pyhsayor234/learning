@@ -1,0 +1,10 @@
+1.if– executes a block if a condition is true.
+2.else – executes a block if the if condition is false.
+3.elif – “else if” for multiple conditions.
+4.for – loop over a sequence (like a list).
+5.while – loop while a condition is true.
+6.break – exits the current loop.
+7.continue – skips the rest of the loop and moves to the next iteration.
+8.def – defines a function.
+9.return – returns a value from a function.
+10.class – defines a class.
